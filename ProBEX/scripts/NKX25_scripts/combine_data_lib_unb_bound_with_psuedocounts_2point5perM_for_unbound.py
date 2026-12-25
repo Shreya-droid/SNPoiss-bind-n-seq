@@ -162,8 +162,8 @@ if __name__ == "__main__":
     combined_df = calculate_enrichment_unbound(combined_df)
     combined_df = calculate_enrichment_library(combined_df)
 
-    combined_df.to_csv("./output/NKX25/merged_df_NKX25_with_pseudocounts_2point5.csv", index=False)
-    print("File saved: merged_df_NKX25_with_pseudocounts_2point5.csv")
+    combined_df.to_csv("./output/NKX25/merged_df_NKX25_with_pseudocounts_2point5_forUnbound.csv", index=False)
+    print("File saved: merged_df_NKX25_with_pseudocounts_2point5_forUnbound.csv")
     end_time = time.time()
     total_time = end_time - start_time
     print(f"Total time taken: {total_time:.2f} seconds")
