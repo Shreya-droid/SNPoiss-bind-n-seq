@@ -7,8 +7,7 @@ Author: [Shreya Sharma]
 Date: [April 08, 2025]
 Description:
 	This Python script processes nucleotide count data from sequencing libraries and bound/unbound experiments
-	to compute enrichment metrics and combined results. Only rows included here if matched rsID in GATA4_accepted_rsIDs.csv. 
-	This output file will be used for fitting.
+	to compute enrichment metrics and combined results. Only rows included here if matched rsID in GATA4_accepted_rsIDs.csv.
 
 """
 
