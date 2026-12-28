@@ -111,8 +111,6 @@ Follow the recommended order below for accurate and reproducible analysis.
 | 27 | `get_AT_GC_percent_withfitted_C_denom.py` | `updated_CORREL_with_bi.xlsx`, `rsID_sequence_percentages.xlsx` |
 | 28 | `plot_ref_alt_allele_v3_withFC.py` | `FC_table_with_bi.xlsx`, `ref_vs_alt_correlation_plot.png`, `{tf}increased_rsIDs.txt`, `{tf}decreased_rsIDs.txt` |
 | 29 | `plot_ref_alt_allele_withFC_without_label.py` | `ref_vs_alt_correlation_plot_without_label.png` |
-| 30 | `combine_data_lib_unb_bound_with_psuedocounts_2point5perM_for_unbound.py` | `merged_df_{tf}_with_pseudocounts_2point5.csv` |
-| 31 | `lineplots_obs_pred_obs_shifted_2_point_5_psuedocounts.py` | `linePlots_fittedK` |
 
 ---
 
@@ -120,7 +118,7 @@ Follow the recommended order below for accurate and reproducible analysis.
 
 | Step | Script | Output |
 |------|---------|---------|
-| 32 | `heatmap_increased_decreased_with_K_values.py` | `K_value_heatmaps/` |
+| 30 | `heatmap_increased_decreased_with_K_values.py` | `K_value_heatmaps/` |
 
 ---
 
@@ -128,9 +126,9 @@ Follow the recommended order below for accurate and reproducible analysis.
 
 | Step | Script | Output |
 |------|---------|---------|
-| 33 | `extract_top_K_values_for_MEME_LSGKM.py` | `500_sequences_for_meme.xlsx`, `all_sequences_for_lsgkm.xlsx` |
-| 34 | `get_fasta_bed_files_v2.py` | `SNPs_500.fa`, `SNPs_500.bed` |
-| 35 | `run_MEME_ChIP_v2.py` | `meme-output_MEME/` |
+| 31 | `extract_top_K_values_for_MEME_LSGKM.py` | `500_sequences_for_meme.xlsx`, `all_sequences_for_lsgkm.xlsx` |
+| 32 | `get_fasta_bed_files_v2.py` | `SNPs_500.fa`, `SNPs_500.bed` |
+| 33 | `run_MEME_ChIP_v2.py` | `meme-output_MEME/` |
 
 ---
 
@@ -138,8 +136,8 @@ Follow the recommended order below for accurate and reproducible analysis.
 
 | Step | Script | Output |
 |------|---------|---------|
-| 36 | `SNPscore_memePWM_logo_with_bars.py` | `processed_increased_sequences.csv`, `processed_decreased_sequences.csv`, `{tf}_motif_analysis_plot.png` |
-| 37 | `motif_affected_unaffected_bySNP.py` | `Pos_motif_affect_reverse_withoutgrid.png`, `Pos_motif_affect_forward_withoutgrid.png`, `contribution_bar_plot_lightblue_orange_red_reverse_withoutgrid.png`, `contribution_bar_plot_lightblue_orange_red_withoutgrid.png` |
+| 34 | `SNPscore_memePWM_logo_with_bars.py` | `processed_increased_sequences.csv`, `processed_decreased_sequences.csv`, `{tf}_motif_analysis_plot.png` |
+| 35 | `motif_affected_unaffected_bySNP.py` | `Pos_motif_affect_reverse_withoutgrid.png`, `Pos_motif_affect_forward_withoutgrid.png`, `contribution_bar_plot_lightblue_orange_red_reverse_withoutgrid.png`, `contribution_bar_plot_lightblue_orange_red_withoutgrid.png` |
 
 ---
 
