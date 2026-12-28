@@ -32,8 +32,6 @@ SCRIPT_GROUPS = {
         "extract_increased_decreased_rsIDs_from_scatterplot_foreach_conc.py",
         "generate_mean_heatmap_from_scatter_for_eachConc.py",
     ],
-    "plot_only_ref":["lineplot_merged_replicates_with_errorBars_ref.py"
-    ],
     "meme": [
         "get_fasta_bed_files_v1.py",
         "run_MEME_ChIP_v1.py",
@@ -47,12 +45,10 @@ SCRIPT_GROUPS = {
         "get_AT_GC_percent_withfitted_C_denom.py",
         "plot_ref_alt_allele_v3_withFC.py",
         "plot_ref_alt_allele_withFC_without_label.py",
-        "combine_data_lib_unb_bound_with_psuedocounts_2point5perM_for_unbound.py",
-        "lineplots_obs_pred_obs_shifted_2_point_5_psuedocounts.py",
         "heatmap_increased_decreased_with_K_values.py"
     ],
     "combine_data": [
-        "combine_data_with_zeronM_lib_unb_bound_with_psuedocounts_2point5perM_for_unbound.py"
+        "combine_data_lib_unb_bound_v2.py"
     ],
     "fitting_plots": [
         "heatmap_increased_decreased_with_K_values.py"
